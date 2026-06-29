@@ -368,7 +368,7 @@ export default function Home() {
                   style={{
                     width: "100%",
                     height: "100%",
-                    borderRadius: "50%",
+                    borderRadius: "0%",
                     objectFit: "cover",
                     display: "block",
                   }}
